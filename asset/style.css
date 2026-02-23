@@ -1,0 +1,461 @@
+body{
+    background-color: #240032;
+    ;
+}
+*{
+    
+    font-family:'Poppins',sans-serif;
+}
+#navbar{
+  position: sticky;
+}
+.nav-container{
+    position: sticky;
+    background-color: #7b00b6;
+    border-radius: 15px;
+    height: 100px;
+}
+
+.nav-content{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-top: 50px;
+   padding-top: 30px;
+    height: 40px;
+    border-radius: 15px;
+   
+}
+.nav-left a{
+    color: #9400cd;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.center-content a{
+padding: 10px;
+text-decoration: none;
+font-size: 20px;
+}
+.nav-right {
+    margin: 10;
+    padding-right: 10px;
+    font-size: 20px;
+}
+.nav-right button{
+    background-color: #9400cd;
+}
+
+/* banner */
+
+
+.image-container {
+    position: relative;
+  
+    /* width: 600px; Adjust as needed */
+}
+
+.image-container img {
+   
+    width: 1200px;
+    padding: 50px;
+    display: block;
+    opacity: 0.8;
+  
+}
+
+.text-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+.text-overlay h3{ 
+    color: black;
+    text-align: center;
+    font-weight: bolder;
+  
+}
+
+.text-overlay p{
+    font-size: 20px;
+    color: black;
+}
+
+.text-overlay button{
+    padding: 17px;
+   margin-left: 100px;
+   
+}
+.text-overlay button.btn-start{
+    background-color:#7b00b6 ;
+    border-radius: 10px;
+    color: white;
+    
+
+}
+
+.text-overlay button.btn-enable{
+    color: #7b00b6  ;
+      border-radius: 10px;
+      
+}
+
+
+
+/* features */
+
+#features h4{
+   color: white;
+}
+
+.feature-container{
+   
+}
+
+.feature-content{
+   display: flex;
+}
+.fea-box{
+    background-color: #7b00b6;
+border: 1px solid white;
+border-radius: 15px;
+color: white;
+padding: 20px;
+margin: 20px;
+box-shadow:  4px 10px rgba(255, 255, 255, 0.5);
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #2c004d;   /* Dark purple background */
+  color: #fff;
+}
+
+.steps-section {
+  padding: 60px 20px;
+  display: flex;
+}
+
+.steps {
+  width: 600px;
+  margin: auto;
+  position: relative;
+}
+
+/* Vertical dotted line */
+.steps::before {
+  content: "";
+  position: absolute;
+  left: 50px;
+  top: 0;
+  height: 80%;
+  border-left: 2px dashed #ffffffaa;
+}
+
+/* Each step */
+.step {
+  display: flex;
+  align-items: center;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+/* Image box */
+.image-box {
+  width: 100px;
+  height: 100px;
+  background: #f3e5d8;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.image-box img {
+  width: 70%;
+}
+
+/* Text content */
+.content {
+  margin-left: 40px;
+}
+
+.content h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.right-image{
+    width: 65%;
+    margin-top: 50px;
+
+}
+
+.right-image img{
+width: 700px;
+border-radius: 15px;
+}
+
+
+
+/* review */
+
+#customer-reviews{
+    margin: 20px;
+}
+.customer-container h3{
+font-weight: bold;
+font-size: 25px;
+}
+.review-name{
+    display: flex;
+}
+.review-name li{
+list-style-type: none;
+}
+.review-name img{
+    padding-top: 20px;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+}
+.para{
+    padding: 0;
+    margin: 0;
+}
+.para h4{
+    color: goldenrod;
+}
+.para p{
+    font: 15px;
+}
+
+
+/* choose */
+
+
+#choose{
+    margin: 20px;
+    padding: 30px;
+}
+.choose-container p{
+    padding: 20px;
+    font-size: 35px;
+    font-weight: bold;
+
+
+
+}
+
+.choose-imagecontent{
+    display: flex;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+.choose-imagecontent img{
+    width: 180px;
+    height: 90px;
+    padding: 20px;
+    
+}
+
+
+/* start */
+
+#start{
+ 
+}
+.start-container{
+text-align: center;
+
+}
+.start-container h2{
+    font-size: 30px;
+}
+
+.btn .s-btn{
+    background-color: #7b00b6;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+.btn .e-btn{
+color: #7b00b6;
+     background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+
+/* footer */
+footer{
+    background-color: #7b00b6;
+    margin: 40px;
+    padding: 40px;
+    color: white;
+    
+}
+.foot-content a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding-top: 50px;
+}
+.foot-content{
+    padding-top: 50px;
+}
+.foot-container{
+    color: white;
+    display: flex;
+    padding: 20px;
+}
+.foot-link{
+    color: white;
+    padding-left: 100px;
+   display: grid;
+  grid-template-columns: repeat(5, 6fr); /* 5 columns */
+  grid-template-rows: repeat(2, 30px);  /* 2 rows */
+ gap: 50px;
+}
+
+.foot-link a{
+    text-decoration: none;
+    color: white;
+}
+
+.symbol link{
+text-align: center;
+color: white;
+margin: 80px;
+}
+.sym{
+
+    margin: 30px;
+   text-align: center;
+   color: white;
+}
+
+.footcont p{
+    text-align: center;
+    background-color: black;
+    padding: 20px;
+}
+
+
+/* features */
+
+.powerfull-image{
+    background-color: white;
+    margin: 40px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.powerfull-image img{
+     width: 1200px;
+    padding: 50px;
+    display: block;
+    /* opacity: 0.8; */
+}
+
+.overlay-content{
+      position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.sta-btn{
+    background-color: #9400cd;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+}
+
+
+
+/* keyfeatures */
+
+.key-para{
+    font-size: 30px;
+    font-weight: bold;
+    width: 40%;
+}
+
+.key-onepara{
+    font-size: 15px;
+    width: 50%;
+}
+
+/* fea-image */
+#feature-img{
+    margin: 20px;
+    padding: 40px;
+}
+.imgcontainer{
+    border-radius: 15px;
+ display: grid;
+ grid-template-columns: repeat(5 ,1fr);
+ grid-template-rows: repeat(2, 2fr);
+}
+.fea-image h3{
+    
+font-size: 15px;
+}
+.fea-image p{
+ 
+    font-size: 10px;
+    width: 60%;
+}
+.fea-image img{
+    border-radius: 15px;
+    display: flex;
+    width: 200px;
+    height: 100px;
+   
+   
+}
+
+/* week */
+
+.week-content{
+      
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+} 
+.button-content{
+    padding-left: 800px;
+    padding-top: 20px;
+   
+}
+
+.button-content .edit-button{
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 8px;
+    width: 100px;
+}
+
+.button-content .Viewall{
+       background-color: #9400cd;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+     width: 100px;
+}

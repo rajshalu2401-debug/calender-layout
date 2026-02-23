@@ -1,0 +1,129 @@
+.planbutton{
+    border: 1px solid ;
+    width: 600px;
+    margin-left: 25%;
+     border-radius: 15px;
+}
+.planbutton button{
+    border: none;
+    background-color: #240032;
+    color: white;
+    justify-content: space-between;
+ margin: 10px;
+ 
+   
+}
+
+.planbutton .month{
+    width: 50%;
+    font-size: 15px;
+}
+
+.planbutton .year{
+  width:42%;
+  font-size: 15;
+   
+}
+
+.pricing-container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  background: #2a0145;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background: #3b0066;
+  color: white;
+  padding: 30px 25px;
+  border-radius: 12px;
+  width: 260px;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card Hover */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+.card h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.card h1 span {
+  font-size: 14px;
+  font-weight: normal;
+  opacity: 0.7;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  border: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+/* Gradient Button */
+.primary {
+  background: linear-gradient(90deg, #a020f0, #ff00cc);
+  color: white;
+}
+
+.primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 0, 204, 0.5);
+}
+
+/* Outline Button */
+.outline {
+  background: transparent;
+  border: 1px solid #aaa;
+  color: white;
+}
+
+.outline:hover {
+  background: white;
+  color: #3b0066;
+  transform: scale(1.05);
+}
+
+.popular .badge {
+  position: absolute;
+  top: -12px;
+  right: 15px;
+  background: #00c3ff;
+  color: black;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
